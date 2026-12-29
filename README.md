@@ -1,6 +1,8 @@
-# Workledger
+# Workledger: Time Tracking and Team Reports
 
-Task-linked time tracking, team reports, and evidence-backed automation opportunities.
+A weekly total tells a manager how long a project took. It doesn’t show how much of that time went into repeating the same task. I built Workledger to connect time entries to individual tasks so a team can trace a report back to the work behind it.
+
+For example, a team might spend part of every Friday collecting figures for a report. Workledger groups the supporting entries so the team can estimate the time involved and compare it with the hours recorded after a change.
 
 [Try the browser demo](https://zulfkicar.github.io/apps/workledger/) · [Portfolio](https://zulfkicar.github.io/)
 
@@ -8,7 +10,7 @@ Task-linked time tracking, team reports, and evidence-backed automation opportun
 
 ## What it does
 
-Record work against tasks, inspect time by project and category, and identify recurring work worth investigating for automation. Every opportunity links to supporting tasks. Estimated recoverable time uses disclosed assumptions. Pilot measurements are recorded separately.
+An estimate of possible savings stays separate from what the team actually measures during a trial.
 
 - Manager configuration for projects, time budgets, and team accounts.
 - Tasks with owners, categories, estimates, due dates, statuses, and notes.
